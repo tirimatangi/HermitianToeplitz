@@ -225,7 +225,7 @@ If there are at least 4 independent cores in the computer, the ratio should be c
 
 #### Compilation
 
-Go to [example](cpp/example) folder where the [makefile](cpp/examples/makefile) is.
+Go to [example](cpp/example) folder where the [makefile](cpp/example/makefile) is.
 - make all - makes an optimized release build  (`NDEBUG` is defined)
 - make     - the same as 'make all'
 - make clean - deletes binaries
